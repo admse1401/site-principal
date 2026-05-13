@@ -1,0 +1,836 @@
+<!-- PARTE 1 INÍCIO -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliança Tur - Excelência em Transporte Corporativo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <!-- Leaflet removido -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<!-- PARTE 1 FIM -->
+<!-- PARTE 2 INÍCIO -->
+<body>
+    <div class="preloader">
+        <div class="loader">
+            <svg class="logo-svg" width="100" height="100" viewBox="0 0 100 100">
+                <path d="M20,50 Q35,20 50,50 T80,50" fill="none" stroke="#003366" stroke-width="5" />
+            </svg>
+        </div>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="#home">
+                        <img src="images/logo.png" alt="Aliança Tur Logo" class="logo-img">
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#quem-somos" class="nav-link">Quem Somos</a></li>
+                        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                        <li><a href="#frota" class="nav-link">Frota</a></li>
+                        <li><a href="#metodologia" class="nav-link">Metodologia</a></li>
+                        <li><a href="#atuacao" class="nav-link">Atuação</a></li>
+                        <li><a href="#clientes" class="nav-link">Clientes</a></li>
+                        <li><a href="#contato" class="nav-link">Contato</a></li>
+                    </ul>
+                </nav>
+                <div class="header-cta">
+                    <a href="tel:+557932178404" class="phone-link"><i class="fas fa-phone-alt"></i> (79) 3217-8404</a>
+                    <a href="#cotacao" class="btn btn-primary">Solicitar Cotação</a>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+<!-- PARTE 2 FIM -->
+<!-- PARTE 3 INÍCIO -->
+    <section id="home" class="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop class="hero-video">
+                <source src="videos/hero-bg.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text" data-aos="fade-up" data-aos-delay="200">
+                    <h1>Gerando valor sendo referência no que faz</h1>
+                    <p class="hero-subtitle">Há 25 anos oferecendo soluções de transporte corporativo com excelência, segurança e confiabilidade.</p>
+                    <div class="hero-cta">
+                        <a href="#cotacao" class="btn btn-primary btn-glow">Solicitar Cotação</a>
+                        <a href="#quem-somos" class="btn btn-outline btn-glass">Conheça Nossa História</a>
+                    </div>
+                </div>
+                <div class="hero-scroll-indicator">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <div>
+                        <span class="scroll-arrow">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-number" data-count="25">0</div>
+                    <div class="stat-label">Anos de Experiência</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon">
+                        <i class="fas fa-bus-alt"></i>
+                    </div>
+                    <div class="stat-number" data-count="330">0</div>
+                    <div class="stat-label">Veículos Modernos</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="stat-number" data-count="5">0</div>
+                    <div class="stat-label">Estados de Atuação</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="stat-text">ISO</div>
+                    <div class="stat-label">9001:2015</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quem-somos" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Quem Somos</h2>
+                <p>Conheça nossa trajetória de excelência no transporte corporativo</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right" data-aos-delay="100">
+                    <h3>25 Anos de Experiência e Confiabilidade</h3>
+                    <p>Fundada em 1998, a Aliança Tur se consolidou como referência no transporte rodoviário de passageiros, especializada em fretamento contínuo para empresas de grande porte.</p>
+                    <p>Com uma frota moderna de mais de 330 veículos equipados com tecnologia de ponta, oferecemos soluções de transporte corporativo que aliam segurança, pontualidade e conforto.</p>
+                    <p>Nossa certificação ISO 9001:2015, mantida desde 2012, reflete nosso compromisso com a qualidade em todos os processos e serviços.</p>
+                    <div class="about-features">
+                        <div class="feature" data-aos="zoom-in" data-aos-delay="100">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Certificação ISO 9001:2015</span>
+                        </div>
+                        <div class="feature" data-aos="zoom-in" data-aos-delay="200">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Compliance Rigoroso</span>
+                        </div>
+                        <div class="feature" data-aos="zoom-in" data-aos-delay="300">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Compromisso Ambiental</span>
+                        </div>
+                        <div class="feature" data-aos="zoom-in" data-aos-delay="400">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Tecnologia de Ponta</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left" data-aos-delay="200">
+                    <div class="image-container">
+                        <img src="images/about-image.jpg" alt="Aliança Tur - 25 anos de história">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="about-badge">
+                        <img src="images/iso-badge.png" alt="Certificação ISO 9001:2015">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="about-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </section>
+
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nossos Serviços</h2>
+                <p>Soluções completas em transporte corporativo</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-business-time"></i>
+                    </div>
+                    <h3>Fretamento Contínuo</h3>
+                    <p>Transporte regular para empresas e indústrias, com gestão de frotas dedicadas e monitoramento em tempo real.</p>
+                    <a href="#cotacao" class="btn btn-outline">Saiba Mais</a>
+                    <div class="service-hover">
+                        <div class="service-hover-content">
+                            <h4>Benefícios</h4>
+                            <ul>
+                                <li>Pontualidade garantida</li>
+                                <li>Veículos exclusivos</li>
+                                <li>Motoristas treinados</li>
+                                <li>Rastreamento 24h</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Transporte para Projetos Especiais</h3>
+                    <p>Soluções para mineração, operações em áreas remotas e logística para grandes obras.</p>
+                    <a href="#cotacao" class="btn btn-outline">Saiba Mais</a>
+                    <div class="service-hover">
+                        <div class="service-hover-content">
+                            <h4>Benefícios</h4>
+                            <ul>
+                                <li>Veículos adaptados</li>
+                                <li>Logística especializada</li>
+                                <li>Operação 24/7</li>
+                                <li>Suporte técnico local</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Gestão de Transporte Corporativo</h3>
+                    <p>Consultoria em mobilidade corporativa, otimização de rotas e custos, relatórios de performance.</p>
+                    <a href="#cotacao" class="btn btn-outline">Saiba Mais</a>
+                    <div class="service-hover">
+                        <div class="service-hover-content">
+                            <h4>Benefícios</h4>
+                            <ul>
+                                <li>Redução de custos</li>
+                                <li>Análise de dados</li>
+                                <li>Dashboards personalizados</li>
+                                <li>Consultoria especializada</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="services-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </section>
+
+    <section id="frota" class="fleet">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nossa Frota</h2>
+                <p>Mais de 330 veículos modernos e equipados com tecnologia de ponta</p>
+            </div>
+            <div class="fleet-tabs" data-aos="fade-up" data-aos-delay="200">
+                <div class="fleet-tab-nav">
+                    <button class="fleet-tab-btn active" data-target="onibus">Ônibus Executivos</button>
+                    <button class="fleet-tab-btn" data-target="micro">Micro-ônibus</button>
+                    <button class="fleet-tab-btn" data-target="vans">Vans</button>
+                </div>
+                <div class="fleet-tab-content">
+                    <div class="fleet-tab-pane active" id="onibus">
+                        <div class="fleet-gallery">
+                            <div class="fleet-item" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="fleet-item-image">
+                                    <img src="images/fleet-bus-1.jpg" alt="Ônibus Executivo">
+                                    <div class="fleet-item-overlay">
+                                        <a href="#" class="fleet-item-view"><i class="fas fa-search-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="fleet-item-info">
+                                    <h4>Ônibus Executivo</h4>
+                                    <ul>
+                                        <li><i class="fas fa-check"></i> Ar-condicionado</li>
+                                        <li><i class="fas fa-check"></i> Poltronas reclináveis até 75°</li>
+                                        <li><i class="fas fa-check"></i> Sanitário a bordo</li>
+                                        <li><i class="fas fa-check"></i> Sistema de áudio/DVD</li>
+                                        <li><i class="fas fa-check"></i> Rastreamento via satélite</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fleet-tab-pane" id="micro">
+                        <div class="fleet-gallery">
+                            <div class="fleet-item" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="fleet-item-image">
+                                    <img src="images/fleet-micro-1.jpg" alt="Micro-ônibus">
+                                    <div class="fleet-item-overlay">
+                                        <a href="#" class="fleet-item-view"><i class="fas fa-search-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="fleet-item-info">
+                                    <h4>Micro-ônibus Executivo</h4>
+                                    <ul>
+                                        <li><i class="fas fa-check"></i> Ar-condicionado</li>
+                                        <li><i class="fas fa-check"></i> Poltronas reclináveis</li>
+                                        <li><i class="fas fa-check"></i> Wi-Fi a bordo</li>
+                                        <li><i class="fas fa-check"></i> Sistema de áudio</li>
+                                        <li><i class="fas fa-check"></i> Rastreamento via satélite</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fleet-tab-pane" id="vans">
+                        <div class="fleet-gallery">
+                            <div class="fleet-item" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="fleet-item-image">
+                                    <img src="images/fleet-van-1.jpg" alt="Van Executiva">
+                                    <div class="fleet-item-overlay">
+                                        <a href="#" class="fleet-item-view"><i class="fas fa-search-plus"></i></a>
+                                    </div>
+                                </div>
+                                <div class="fleet-item-info">
+                                    <h4>Van Executiva</h4>
+                                    <ul>
+                                        <li><i class="fas fa-check"></i> Ar-condicionado</li>
+                                        <li><i class="fas fa-check"></i> Poltronas confortáveis</li>
+                                        <li><i class="fas fa-check"></i> Wi-Fi a bordo</li>
+                                        <li><i class="fas fa-check"></i> Porta USB</li>
+                                        <li><i class="fas fa-check"></i> Rastreamento via satélite</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="fleet-3d-view" data-aos="fade-up" data-aos-delay="300">
+                <h3>Tour Virtual 360°</h3>
+                <p>Explore o interior dos nossos veículos em realidade virtual</p>
+                <div class="fleet-3d-container">
+                    <div class="fleet-3d-placeholder">
+                        <img src="images/360-view.jpg" alt="Tour Virtual 360°">
+                        <div class="fleet-3d-overlay">
+                            <a href="#" class="btn btn-primary"><i class="fas fa-vr-cardboard"></i> Iniciar Tour 360°</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- PARTE 3 FIM -->
+<!-- PARTE 4 INÍCIO -->
+    <section id="metodologia" class="methodology">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Metodologia e Qualidade</h2>
+                <p>Processos estruturados para garantir excelência operacional</p>
+            </div>
+            <div class="methodology-content">
+                <div class="methodology-grid">
+                    <div class="methodology-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="methodology-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3>Metodologia 5S e 5W2H</h3>
+                        <p>Implementação contínua para garantir organização e eficiência operacional, resolvendo problemas de forma rápida e transparente.</p>
+                        <div class="methodology-hover">
+                            <div class="methodology-hover-content">
+                                <ul>
+                                    <li><strong>5S:</strong> Seiri, Seiton, Seiso, Seiketsu, Shitsuke</li>
+                                    <li><strong>5W2H:</strong> What, Why, Where, When, Who, How, How much</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="methodology-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="methodology-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3>Ciclo PDCA</h3>
+                        <p>Planejamento, Desenvolvimento, Correção e Ação aplicados em todos os processos, garantindo melhoria contínua.</p>
+                        <div class="methodology-hover">
+                            <div class="methodology-hover-content">
+                                <div class="pdca-diagram">
+                                    <div class="pdca-step pdca-plan">P</div>
+                                    <div class="pdca-step pdca-do">D</div>
+                                    <div class="pdca-step pdca-check">C</div>
+                                    <div class="pdca-step pdca-act">A</div>
+                                    <div class="pdca-arrow"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="methodology-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="methodology-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Sistema de Gestão da Qualidade</h3>
+                        <p>Estrutura robusta baseada na norma ISO 9001:2015, assegurando a eficácia e a conformidade dos serviços prestados.</p>
+                        <div class="methodology-hover">
+                            <div class="methodology-hover-content">
+                                <ul>
+                                    <li>Foco no cliente</li>
+                                    <li>Liderança comprometida</li>
+                                    <li>Abordagem de processos</li>
+                                    <li>Melhoria contínua</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="methodology-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="methodology-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Compliance Rigoroso</h3>
+                        <p>Políticas de conformidade que garantem o cumprimento de todas as leis e regulamentos aplicáveis.</p>
+                        <div class="methodology-hover">
+                            <div class="methodology-hover-content">
+                                <ul>
+                                    <li>Código de ética</li>
+                                    <li>Políticas anticorrupção</li>
+                                    <li>Treinamento contínuo</li>
+                                    <li>Auditoria interna</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="methodology-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </section>
+
+    <section id="atuacao" class="geographic">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Atuação Geográfica</h2>
+                <p>Presença estratégica em cinco estados brasileiros</p>
+            </div>
+            <div class="geographic-grid">
+                <div class="svg-brasil-container">
+                    <object id="svg-brasil" type="image/svg+xml" data="images/brazilHigh.svg" width="100%" height="600"></object>
+                    <div class="address-hover-card"></div>
+                </div>
+                <div class="state-flags-bar">
+                    <div class="state-flag" data-state="SE"><img src="images/flag-sergipe.png" alt="Sergipe"></div>
+                    <div class="state-flag" data-state="PA"><img src="images/flag-para.png" alt="Pará"></div>
+                    <div class="state-flag" data-state="PI"><img src="images/flag-piaui.png" alt="Piauí"></div>
+                    <div class="state-flag" data-state="GO"><img src="images/flag-goias.png" alt="Goiás"></div>
+                    <div class="state-flag" data-state="MA"><img src="images/flag-maranhao.png" alt="Maranhão"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="clientes" class="clients">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nossos Clientes</h2>
+                <p>Parcerias de sucesso com empresas de grande porte</p>
+            </div>
+            <div class="clients-logos" data-aos="fade-up" data-aos-delay="200">
+                <div class="client-logo">
+                    <img src="images/logo-vale.png" alt="Vale">
+                </div>
+                <div class="client-logo">
+                    <img src="images/logo-petrobras.png" alt="Petrobras">
+                </div>
+                <div class="client-logo">
+                    <img src="images/logo-sodexo.png" alt="Sodexo">
+                </div>
+                <div class="client-logo" onclick="window.open('https://mipengenharia.com.br/', '_blank')">
+                    <img src="images/logo-mip.png" alt="MIP Engenharia">
+                </div>
+                <div class="client-logo">
+                    <img src="images/logo-milplan.png" alt="Milplan">
+                </div>
+                <div class="client-logo">
+                    <img src="images/logo-uem.png" alt="UEM">
+                </div>
+            </div>
+        </div>
+        <div class="clients-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Depoimentos</h2>
+                <p>O que nossos clientes dizem sobre nós</p>
+            </div>
+            <div class="testimonials-slider" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"A Aliança Tur tem sido uma parceira fundamental para o transporte de nossos colaboradores. A pontualidade e a qualidade da frota garantem que nossas equipes cheguem sempre no horário e com conforto. A certificação ISO 9001 se reflete na excelência do serviço prestado."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <img src="images/testimonial-1.jpg" alt="Carlos Silva">
+                                    </div>
+                                    <div class="author-info">
+                                        <h4>Carlos Silva</h4>
+                                        <p>Vale</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"Trabalhamos com a Aliança Tur há mais de 5 anos e sempre tivemos um atendimento excepcional. Os motoristas são extremamente profissionais e os veículos são sempre impecáveis. O sistema de rastreamento via satélite nos dá tranquilidade quanto à segurança de nossos funcionários."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <img src="images/testimonial-2.jpg" alt="Mariana Costa">
+                                    </div>
+                                    <div class="author-info">
+                                        <h4>Mariana Costa</h4>
+                                        <p>Sodexo</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-text">"A Aliança Tur se destaca pela flexibilidade e capacidade de atender demandas urgentes. Mesmo com solicitações de última hora, sempre conseguem disponibilizar veículos adequados às nossas necessidades. Um parceiro confiável para qualquer empresa."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <img src="images/testimonial-3.jpg" alt="Roberto Mendes">
+                                    </div>
+                                    <div class="author-info">
+                                        <h4>Roberto Mendes</h4>
+                                        <p>MIP Engenharia</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+<!-- PARTE 4 FIM -->
+<!-- PARTE 5 INÍCIO -->
+    <section id="cotacao" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+                    <h2>Entre em Contato</h2>
+                    <p>Estamos prontos para oferecer a melhor solução em transporte corporativo para sua empresa.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Avenida monteiro Lobato, 734 Bairro Atalaia, Aracaju, SE, Brasil</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p>(79) 3217-8404 / 3223-1006</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p>faleconosco@aliancatur.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <h4>Redes Sociais</h4>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/admin.aliancatur" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/aliancatur.oficial/" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/5579991767980" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form" data-aos="fade-left" data-aos-delay="200">
+                    <div class="form-container">
+                        <h3>Solicite uma Cotação</h3>
+                        <form id="quote-form">
+                            <div class="form-group">
+                                <label for="name">Nome da Empresa</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="focus-border"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact">Nome do Contato</label>
+                                <input type="text" id="contact" name="contact" required>
+                                <span class="focus-border"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="focus-border"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefone</label>
+                                <input type="tel" id="phone" name="phone" required>
+                                <span class="focus-border"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Serviço de Interesse</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Selecione</option>
+                                    <option value="fretamento">Fretamento Contínuo</option>
+                                    <option value="projetos">Transporte para Projetos Especiais</option>
+                                    <option value="gestao">Gestão de Transporte Corporativo</option>
+                                </select>
+                                <span class="focus-border"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Detalhes da Solicitação</label>
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                                <span class="focus-border"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-glow">Enviar Solicitação</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contact-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <img src="images/logo-white.png" alt="Aliança Tur Logo">
+                        <p>Gerando valor sendo referência no que faz.</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Links Rápidos</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#quem-somos">Quem Somos</a></li>
+                            <li><a href="#servicos">Serviços</a></li>
+                            <li><a href="#frota">Frota</a></li>
+                            <li><a href="#metodologia">Metodologia</a></li>
+                            <li><a href="#atuacao">Atuação</a></li>
+                            <li><a href="#clientes">Clientes</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contato</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Avenida monteiro Lobato, 734 Bairro Atalaia, Aracaju, SE</p>
+                        <p><i class="fas fa-phone-alt"></i> (79) 3217-8404 / 3223-1006</p>
+                        <p><i class="fas fa-envelope"></i> faleconosco@aliancatur.com</p>
+                    </div>
+                    <div class="footer-newsletter">
+                        <h4>Newsletter</h4>
+                        <p>Inscreva-se para receber novidades e ofertas especiais.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Seu e-mail" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Aliança Tur. Todos os direitos reservados.</p>
+                    <div class="footer-certifications">
+                        <img src="images/iso-badge-small.png" alt="ISO 9001:2015">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <div class="gallery-modal">
+        <div class="gallery-modal-content">
+            <span class="gallery-close">&times;</span>
+            <div class="gallery-image-container">
+                <img src="" alt="Imagem Ampliada" class="gallery-image">
+            </div>
+            <div class="gallery-caption"></div>
+            <div class="gallery-controls">
+                <button class="gallery-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="gallery-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <!-- Leaflet removido -->
+    <script src="script.js"></script>
+    <script>
+    // Coordenadas das filiais da Aliança Tur
+    const filialCoords = {
+        sergipe: [
+            { cidade: "Aracaju", coords: [-10.9472, -37.0731], endereco: "Av. Monteiro Lobato, 734 - Atalaia, Aracaju - SE, 49037-220" }
+        ],
+        para: [
+            { cidade: "Canaã dos Carajás", coords: [-5.3176, -48.2066], endereco: "R. Bauxita, S/N, Canaã dos Carajás - PA, 68537-000" },
+            { cidade: "Parauapebas", coords: [-6.0763, -49.9037], endereco: "Av. G5, S/N, Quadra 28G Lote 004 - Cidade Jardim, Parauapebas - PA, 68515-000" }
+        ],
+        piaui: [
+            { cidade: "Teresina", coords: [-5.0892, -42.8016], endereco: "Av. Principal, 456, Centro, Teresina, PI" }
+        ],
+        goias: [
+            { cidade: "Goiânia", coords: [-16.6869, -49.2648], endereco: "Rua Central, 789, Setor Oeste, Goiânia, GO" },
+            { cidade: "Santa Terezinha de Goiás", coords: [-14.445, -49.694444], endereco: "Rua Ico Diogo, Q. 20, L. 01, S/N, Setor Sul, CEP: 76500-000, Santa Terezinha de Goiás - GO" }
+        ],
+        maranhao: [
+            { cidade: "São Luís", coords: [-2.5297, -44.3028], endereco: "Av. Litorânea, 1010, Centro, São Luís, MA" }
+        ]
+    };
+
+    <!-- Função initOSMMap removida completamente -->
+
+    /**
+     * Manipula a troca de abas e inicializa/atualiza o mapa.
+     * @param {string} state - O estado da aba a ser ativada.
+     */
+    function handleStateTabClick(state) {
+        // 1. Desativa a aba e mapa anterior
+        document.querySelectorAll('.state-tab').forEach(tab => tab.classList.remove('active'));
+        
+        // 2. Ativa a nova aba
+        const newTab = document.querySelector(`.state-tab[data-state="${state}"]`);
+        if (newTab) {
+            newTab.classList.add('active');
+            // 3. Inicializa/atualiza o mapa após a aba estar ativa
+            initOSMMap(state);
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        // Inicializa o mapa da aba padrão (Sergipe)
+        const defaultState = document.querySelector('.state-tab.active')?.getAttribute('data-state');
+        if (defaultState) {
+            initOSMMap(defaultState);
+        }
+
+        // Event Listeners para botões/caminhos do mapa SVG
+        document.querySelectorAll('.state-path, .state-flag').forEach(element => {
+            element.addEventListener('click', function(event) {
+                // Obtém o estado a partir do atributo data-state
+                const state = event.currentTarget.getAttribute('data-state');
+                
+                // 1. Troca a aba
+                handleStateTabClick(state);
+
+                // 2. Se for um clique em bandeira/caminho, centraliza e abre o popup do marcador
+                const mapId = `map-${state}`;
+                const mapDiv = document.getElementById(mapId);
+                
+                // Uso da referência robusta
+                // Leaflet removido
+
+                if (map && map._customMarkers) {
+                    const filialName = state === 'sergipe' ? 'aracaju' : 
+                                       state === 'para' ? 'canaã dos carajás' : // Exemplo: escolhe a primeira filial
+                                       state === 'piaui' ? 'teresina' : 
+                                       state === 'goias' ? 'goiânia' : 
+                                       state === 'maranhao' ? 'são luís' : null;
+
+                    const marker = map._customMarkers[filialName];
+                    if (marker) {
+                        map.setView(marker.getLatLng(), 15, { animate: true });
+                        marker.openPopup();
+                    }
+                }
+            });
+        });
+        
+        // Listener para os botões de frota (Manter, mas o foco da correção foi o mapa)
+        document.querySelectorAll('.fleet-tab-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Lógica de troca de abas de frota (assumindo que existe em script.js)
+            });
+        });
+    });
+    </script>
+<!-- PARTE 5 FIM -->
+</body>
+</html>
