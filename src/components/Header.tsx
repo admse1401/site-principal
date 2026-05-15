@@ -54,8 +54,8 @@ export default function Header() {
               <i className="fas fa-phone"></i>
               +55 (79) 3211-1234
             </a>
-            <a href="/dashboard/login" className="btn btn-primary" style={{ padding: '10px 20px' }}>
-              Portal Colaborador
+            <a href="/portal" className="btn btn-primary" style={{ padding: '10px 20px' }}>
+              PORTAL DO COLABORADOR
             </a>
           </div>
 

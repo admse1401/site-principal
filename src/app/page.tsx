@@ -10,7 +10,7 @@ import TestimonialsSection from '@/components/sections/TestimonialsSection';
 import ContactSection from '@/components/sections/ContactSection';
 import FooterSection from '@/components/sections/FooterSection';
 import { useAOS } from '@/hooks';
-import { MethodologySection } from '@/components/sections';
+import { MethodologySection, GeographicSection, ClientsSection } from '@/components/sections';
 
 export default function Home() {
   useAOS();
@@ -25,6 +25,8 @@ export default function Home() {
         <MethodologySection />
         <ServicesSection />
         <FleetSection />
+        <GeographicSection />
+        <ClientsSection />
         <TestimonialsSection />
         <ContactSection />
       </main>

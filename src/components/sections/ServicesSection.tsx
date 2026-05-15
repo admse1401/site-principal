@@ -1,6 +1,11 @@
-import React from 'react';
+'use client';
+
+import React, { useRef } from 'react';
+import { useGSAP } from '@/hooks';
+import gsap from 'gsap';
 
 export default function ServicesSection() {
+  const sectionRef = useRef<HTMLElement>(null);
   const services = [
     {
       icon: 'fa-business-time',
@@ -22,16 +27,43 @@ export default function ServicesSection() {
     }
   ];
 
+  useGSAP(() => {
+    gsap.from('.service-card', {
+      scrollTrigger: {
+        trigger: '.services-grid',
+        start: 'top 80%',
+      },
+      y: 100,
+      opacity: 0,
+      rotationX: -45,
+      stagger: 0.2,
+      duration: 1,
+      ease: 'power4.out'
+    });
+
+    gsap.to('.services-shapes .shape', {
+      scrollTrigger: {
+        trigger: sectionRef.current,
+        start: 'top bottom',
+        end: 'bottom top',
+        scrub: true
+      },
+      x: (i) => (i === 0 ? -50 : 50),
+      rotation: 90,
+      ease: 'none'
+    });
+  });
+
   return (
-    <section id="servicos" className="services">
+    <section id="servicos" className="services" ref={sectionRef}>
       <div className="container">
-        <div className="section-header" data-aos="fade-up">
+        <div className="section-header">
           <h2>Nossos Serviços</h2>
           <p>Soluções completas em transporte corporativo</p>
         </div>
         <div className="services-grid">
           {services.map((service, index) => (
-            <div key={index} className="service-card" data-aos="flip-left" data-aos-delay={(index + 1) * 100}>
+            <div key={index} className="service-card">
               <div className="service-icon"><i className={`fas ${service.icon}`}></i></div>
               <h3>{service.title}</h3>
               <p>{service.desc}</p>

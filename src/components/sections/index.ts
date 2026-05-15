@@ -7,3 +7,5 @@ export { default as TestimonialsSection } from './TestimonialsSection';
 export { default as ContactSection } from './ContactSection';
 export { default as FooterSection } from './FooterSection';
 export { default as MethodologySection } from './MethodologySection';
+export { default as GeographicSection } from './GeographicSection';
+export { default as ClientsSection } from './ClientsSection';

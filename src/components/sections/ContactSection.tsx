@@ -1,8 +1,11 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useRef } from 'react';
+import { useGSAP } from '@/hooks';
+import gsap from 'gsap';
 
 export default function ContactSection() {
+  const sectionRef = useRef<HTMLElement>(null);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -18,22 +21,54 @@ export default function ContactSection() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Placeholder: enviar dados do formulário
     console.log('Form submitted:', formData);
     alert('Obrigado! Entraremos em contato em breve.');
     setFormData({ name: '', email: '', phone: '', company: '', message: '' });
   };
 
+  useGSAP(() => {
+    gsap.from('.contact-info', {
+      scrollTrigger: {
+        trigger: '.contact-grid',
+        start: 'top 80%',
+      },
+      x: -50,
+      opacity: 0,
+      duration: 1
+    });
+
+    gsap.from('.contact-form', {
+      scrollTrigger: {
+        trigger: '.contact-grid',
+        start: 'top 80%',
+      },
+      x: 50,
+      opacity: 0,
+      duration: 1
+    });
+
+    gsap.from('.contact-item', {
+      scrollTrigger: {
+        trigger: '.contact-details',
+        start: 'top 90%',
+      },
+      y: 20,
+      opacity: 0,
+      stagger: 0.1,
+      duration: 0.5
+    });
+  });
+
   return (
-    <section id="contato" className="contact">
+    <section id="contato" className="contact" ref={sectionRef}>
       <div className="container">
-        <div className="section-header" data-aos="fade-up">
+        <div className="section-header">
           <h2 data-text="Contato">Entre em Contato</h2>
           <p>Estamos prontos para atender suas necessidades</p>
         </div>
 
         <div className="contact-grid">
-          <div className="contact-info" data-aos="fade-right">
+          <div className="contact-info">
             <h2>Informações de Contato</h2>
 
             <div className="contact-details">
@@ -41,8 +76,8 @@ export default function ContactSection() {
                 <i className="fas fa-phone"></i>
                 <div>
                   <h4>Telefone</h4>
-                  <p>+55 (79) 3211-1234</p>
-                  <p>+55 (79) 3211-5678</p>
+                  <p>+55 (79) 3217-8404</p>
+                  <p>+55 (79) 99999-9999</p>
                 </div>
               </div>
 
@@ -50,8 +85,8 @@ export default function ContactSection() {
                 <i className="fas fa-envelope"></i>
                 <div>
                   <h4>E-mail</h4>
-                  <p>contato@aliancatur.com.br</p>
-                  <p>suporte@aliancatur.com.br</p>
+                  <p>faleconosco@aliancatur.com</p>
+                  <p>comercial@aliancatur.com</p>
                 </div>
               </div>
 
@@ -59,8 +94,8 @@ export default function ContactSection() {
                 <i className="fas fa-map-marker-alt"></i>
                 <div>
                   <h4>Endereço</h4>
-                  <p>Aracaju, Sergipe</p>
-                  <p>Brasil</p>
+                  <p>Av. Monteiro Lobato, 734</p>
+                  <p>Aracaju, Sergipe - Brasil</p>
                 </div>
               </div>
 
@@ -77,87 +112,46 @@ export default function ContactSection() {
             <div className="contact-social">
               <h4>Redes Sociais</h4>
               <div className="social-icons">
-                <a href="#" title="Facebook">
-                  <i className="fab fa-facebook-f"></i>
-                </a>
-                <a href="#" title="Instagram">
-                  <i className="fab fa-instagram"></i>
-                </a>
-                <a href="#" title="WhatsApp">
-                  <i className="fab fa-whatsapp"></i>
-                </a>
-                <a href="#" title="LinkedIn">
-                  <i className="fab fa-linkedin-in"></i>
-                </a>
+                <a href="#" title="Facebook"><i className="fab fa-facebook-f"></i></a>
+                <a href="#" title="Instagram"><i className="fab fa-instagram"></i></a>
+                <a href="#" title="WhatsApp"><i className="fab fa-whatsapp"></i></a>
+                <a href="#" title="LinkedIn"><i className="fab fa-linkedin-in"></i></a>
               </div>
             </div>
           </div>
 
-          <div className="contact-form" data-aos="fade-left">
+          <div className="contact-form">
             <div className="form-container">
               <h3>Solicitar Cotação</h3>
 
               <form onSubmit={handleSubmit}>
                 <div className="form-group">
                   <label htmlFor="name">Nome Completo</label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    required
-                  />
+                  <input type="text" id="name" name="name" value={formData.name} onChange={handleChange} required />
                   <div className="focus-border"></div>
                 </div>
 
                 <div className="form-group">
                   <label htmlFor="email">E-mail</label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                  />
+                  <input type="email" id="email" name="email" value={formData.email} onChange={handleChange} required />
                   <div className="focus-border"></div>
                 </div>
 
                 <div className="form-group">
                   <label htmlFor="phone">Telefone</label>
-                  <input
-                    type="tel"
-                    id="phone"
-                    name="phone"
-                    value={formData.phone}
-                    onChange={handleChange}
-                    required
-                  />
+                  <input type="tel" id="phone" name="phone" value={formData.phone} onChange={handleChange} required />
                   <div className="focus-border"></div>
                 </div>
 
                 <div className="form-group">
                   <label htmlFor="company">Empresa</label>
-                  <input
-                    type="text"
-                    id="company"
-                    name="company"
-                    value={formData.company}
-                    onChange={handleChange}
-                  />
+                  <input type="text" id="company" name="company" value={formData.company} onChange={handleChange} />
                   <div className="focus-border"></div>
                 </div>
 
                 <div className="form-group">
                   <label htmlFor="message">Mensagem</label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                  ></textarea>
+                  <textarea id="message" name="message" value={formData.message} onChange={handleChange} required></textarea>
                   <div className="focus-border"></div>
                 </div>
 
