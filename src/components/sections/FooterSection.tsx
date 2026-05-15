@@ -1,82 +1,47 @@
-'use client';
+import React from 'react';
 
 export default function FooterSection() {
-  const currentYear = new Date().getFullYear();
-
   return (
     <footer className="footer">
       <div className="footer-top">
         <div className="container">
           <div className="footer-content">
             <div className="footer-logo">
-              <img src="/images/logo-white.png" alt="Aliança Tur Logo" style={{ height: '50px' }} />
-              <p>Há 25 anos conectando pessoas com confiança e profissionalismo.</p>
+              <img src="/images/logo-white.png" alt="Aliança Tur Logo" />
+              <p>Gerando valor sendo referência no que faz.</p>
             </div>
-
             <div className="footer-links">
               <h4>Links Rápidos</h4>
               <ul>
-                <li>
-                  <a href="#home">Início</a>
-                </li>
-                <li>
-                  <a href="#sobre">Sobre</a>
-                </li>
-                <li>
-                  <a href="#servicos">Serviços</a>
-                </li>
-                <li>
-                  <a href="#frota">Frota</a>
-                </li>
-                <li>
-                  <a href="#contato">Contato</a>
-                </li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#frota">Frota</a></li>
+                <li><a href="#contato">Contato</a></li>
               </ul>
             </div>
-
-            <div className="footer-links">
-              <h4>Serviços</h4>
-              <ul>
-                <li>
-                  <a href="#">Transporte Corporativo</a>
-                </li>
-                <li>
-                  <a href="#">Fretamento</a>
-                </li>
-                <li>
-                  <a href="#">Eventos</a>
-                </li>
-                <li>
-                  <a href="#">Turismo</a>
-                </li>
-              </ul>
-            </div>
-
             <div className="footer-contact">
               <h4>Contato</h4>
-              <p>
-                <i className="fas fa-phone"></i>
-                +55 (79) 3211-1234
-              </p>
-              <p>
-                <i className="fas fa-envelope"></i>
-                contato@aliancatur.com.br
-              </p>
-              <p>
-                <i className="fas fa-map-marker-alt"></i>
-                Aracaju, SE - Brasil
-              </p>
+              <p><i className="fas fa-map-marker-alt"></i> Av. Monteiro Lobato, 734, Aracaju, SE</p>
+              <p><i className="fas fa-phone-alt"></i> (79) 3217-8404</p>
+              <p><i className="fas fa-envelope"></i> faleconosco@aliancatur.com</p>
+            </div>
+            <div className="footer-newsletter">
+              <h4>Newsletter</h4>
+              <form className="newsletter-form">
+                <input type="email" placeholder="Seu e-mail" required />
+                <button type="submit"><i className="fas fa-paper-plane"></i></button>
+              </form>
             </div>
           </div>
         </div>
       </div>
-
       <div className="footer-bottom">
         <div className="container">
           <div className="footer-bottom-content">
-            <p>&copy; {currentYear} Aliança Tur. Todos os direitos reservados.</p>
+            <p>&copy; 2025 Aliança Tur. Todos os direitos reservados.</p>
             <div className="footer-certifications">
-              <span>Certificado ISO 9001:2015</span>
+              <img src="/images/iso-badge-small.png" alt="ISO 9001:2015" />
             </div>
           </div>
         </div>

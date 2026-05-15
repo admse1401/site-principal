@@ -6,3 +6,4 @@ export { default as FleetSection } from './FleetSection';
 export { default as TestimonialsSection } from './TestimonialsSection';
 export { default as ContactSection } from './ContactSection';
 export { default as FooterSection } from './FooterSection';
+export { default as MethodologySection } from './MethodologySection';

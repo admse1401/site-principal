@@ -1,0 +1,16 @@
+declare module '*.css';
+declare module '*.scss';
+declare module '*.sass';
+declare module '*.less';
+declare module '*.svg';
+declare module '*.png';
+declare module '*.jpg';
+declare module '*.jpeg';
+declare module '*.gif';
+declare module '*.webp';
+declare module '*.avif';
+declare module '*.ico';
+declare module '*.mp4';
+declare module '*.mov';
+declare module '*.mp3';
+declare module '*.wav';

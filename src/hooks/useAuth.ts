@@ -42,6 +42,7 @@ export function useAuth() {
   const logout = () => {
     localStorage.removeItem('isLoggedIn');
     localStorage.removeItem('user');
+    document.cookie = 'alianca-tur-auth=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT; SameSite=Lax';
     setUser(null);
     setIsAuthenticated(false);
     router.push('/dashboard/login');

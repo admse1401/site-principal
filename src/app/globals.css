@@ -3126,3 +3126,14 @@ body:hover .cursor-outline {
 #svg-brasil path#MA {
     fill: #004d99 !important;
 }
+
+/* Adicione isso ao seu arquivo de CSS principal */
+.logo-sipat img { height: 160px; width: auto; object-fit: contain; }
+.logo-alianca img { height: 180px; width: auto; object-fit: contain; }
+.logo-sesmt img { height: 160px; width: auto; object-fit: contain; }
+
+/* Para evitar que a logo "estoure" a tela como na imagem */
+.site-header img {
+  max-width: 200px;
+  height: auto;
+}

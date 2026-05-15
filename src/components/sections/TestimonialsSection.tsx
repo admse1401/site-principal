@@ -1,58 +1,54 @@
 'use client';
-
-import TestimonialCard from '@/components/TestimonialCard';
-import { useSwiper } from '@/hooks';
+import React, { useEffect } from 'react';
 
 export default function TestimonialsSection() {
-  useSwiper('.swiper-container', {
-    slidesPerView: 1,
-    spaceBetween: 30,
-    loop: true,
-    autoplay: { delay: 5000, disableOnInteraction: false },
-    pagination: { el: '.swiper-pagination', clickable: true },
-    navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
-  });
-
-  const testimonials = [
-    {
-      text: 'A Aliança Tur superou nossas expectativas. Profissionalismo e pontualidade em cada viagem.',
-      author: 'Carlos Silva',
-      role: 'Gerente de Logística',
-      rating: 5,
-    },
-    {
-      text: 'Excelente atendimento e frota impecável. Recomendamos para todas as nossas necessidades de transporte.',
-      author: 'Maria Santos',
-      role: 'Coordenadora de Eventos',
-      rating: 5,
-    },
-    {
-      text: 'Confiável e segura. A Aliança Tur é nossa parceira de confiança há anos.',
-      author: 'João Oliveira',
-      role: 'Diretor Executivo',
-      rating: 5,
-    },
-  ];
+  useEffect(() => {
+    // Inicialização do Swiper (conforme lógica do seu arquivo original)
+    const w = window as any;
+    if (w.Swiper) {
+      new w.Swiper('.swiper-container', {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        loop: true,
+        autoplay: { delay: 5000 },
+        pagination: { el: '.swiper-pagination', clickable: true },
+        navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+      });
+    }
+  }, []);
 
   return (
     <section className="testimonials">
       <div className="container">
         <div className="section-header" data-aos="fade-up">
-          <h2 data-text="Depoimentos">O que nossos clientes dizem</h2>
-          <p>Satisfação e confiança refletem na qualidade de nosso serviço</p>
+          <h2>Depoimentos</h2>
+          <p>O que nossos clientes dizem sobre nós</p>
         </div>
-
-        <div className="testimonials-slider" data-aos="fade-up">
+        <div className="testimonials-slider" data-aos="fade-up" data-aos-delay="200">
           <div className="swiper-container">
             <div className="swiper-wrapper">
-              {testimonials.map((testimonial, idx) => (
-                <TestimonialCard key={idx} {...testimonial} />
-              ))}
+              {/* Slide 1 */}
+              <div className="swiper-slide">
+                <div className="testimonial-card">
+                  <div className="testimonial-rating">
+                    {[1, 2, 3, 4, 5].map((i) => <i key={i} className="fas fa-star"></i>)}
+                  </div>
+                  <p className="testimonial-text">"A Aliança Tur tem sido uma parceira fundamental..."</p>
+                  <div className="testimonial-author">
+                    <div className="author-image"><img src="/images/testimonial-1.jpg" alt="Carlos Silva" /></div>
+                    <div className="author-info">
+                      <h4>Carlos Silva</h4>
+                      <p>Vale</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              {/* Adicione os outros slides conforme o index.html */}
             </div>
             <div className="swiper-pagination"></div>
-            <div className="swiper-button-next"></div>
-            <div className="swiper-button-prev"></div>
           </div>
+          <div className="swiper-button-next"></div>
+          <div className="swiper-button-prev"></div>
         </div>
       </div>
     </section>
